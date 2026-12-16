@@ -16,7 +16,7 @@
 
 ## About
 
-- Computer Engineering graduate (2023).
+- Computer Engineering graduate .
 - Interested in backend and frontend development, mobile applications and applied AI.
 - Focused on learning, problem-solving and building practical software projects.
 
